@@ -6,4 +6,4 @@ Healpix = "9f4e344d-96bc-545a-84a3-ae6b9e1b672b"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [compat]
-CUDA = "5"
+CUDA = "5, 6"
